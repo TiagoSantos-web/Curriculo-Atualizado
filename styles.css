@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap');
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #cfd8dc;
+  font-family: 'Roboto Mono', monospace;
+  padding: 30px 20px;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: rgba(20, 33, 44, 0.85);
+  padding: 40px 30px;
+  border-radius: 15px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 0 20px #00ff99aa;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow:
+    0 0 12px #00ff99cc,
+    inset 0 0 15px #00ff9955;
+  border: 3px solid #00ff99;
+  margin: 0 auto 25px auto;
+  display: block;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+}
+
+.role {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #00ff99;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.contact {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #a0d9b8;
+}
+
+.contact a {
+  color: #00ff99;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Nova seção Sobre Mim com fundo ajustado */
+.about {
+  background-color: rgba(30, 40, 50, 0.7); /* tom escuro translúcido */
+  padding: 25px 30px;
+  border-radius: 12px;
+  color: #cfd8dc; /* cor clara para boa leitura */
+  margin-bottom: 40px;
+  box-shadow: 0 0 12px #00ff99aa;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.about h2 {
+  color: #00ff99;
+  margin-bottom: 15px;
+}
+
+/* Seção de habilidades */
+.skills h2 {
+  color: #00ff99;
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #00ff99;
+  padding-bottom: 8px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.skill {
+  background: #004d33;
+  color: #a0d9b8;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 0 10px #00ff99aa;
+  user-select: none;
+  transition: background 0.3s ease, color 0.3s ease;
+  cursor: default;
+}
+
+.skill:hover {
+  background: #00ff99;
+  color: #002200;
+  box-shadow: 0 0 15px #00ff99ff;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  .profile-pic {
+    width: 130px;
+    height: 130px;
+  }
+
+  .role {
+    font-size: 1.2rem;
+  }
+
+  .about {
+    font-size: 1rem;
+    padding: 20px 15px;
+  }
+
+  .skills h2 {
+    font-size: 1.4rem;
+  }
+
+  .skill {
+    font-size: 0.9rem;
+    padding: 6px 14px;
+  }
+}
